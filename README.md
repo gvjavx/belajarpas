@@ -24,4 +24,4 @@ npm run preview  # menjalankan hasil build
 
 ## Live demo
 
-_Belum di-deploy. Tambahkan tautan Vercel di sini._
+https://belajarpas.aufaltech.my.id
